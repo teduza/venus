@@ -14,7 +14,8 @@ She uses the exact same sovereign offline AI architecture as M.A.R.S. Companion 
 
 ## Leadership & Team
 1. **Aleksandr Sarkisian** — Founder, Director & Inventor (https://teduza.cfd/founder/, Wikidata: https://www.wikidata.org/wiki/Q141447666)
-2. **Gagik Hakobyan** (Гагик Акопян / Գագիկ Հակոբյան) — Vice President, Executive Operations & Partnerships (Email: vp@teduza.cfd, Wikidata: https://www.wikidata.org/wiki/Q142094904)
+2. **Gagik Hakobyan** (Гагик Акопян / Գագիկ Հակոբյան) — Vice President, Executive Operations & Partnerships (Profile: https://gagik.teduza.com/, Email: vp@teduza.cfd, Wikidata: https://www.wikidata.org/wiki/Q142094904)
+3. **Lilit Khacheryan** (Лилит Хачерян / Լիլիթ Խաչերյան) — Assistant to the Vice President, Administrative Coordination & Executive Support (Profile: https://lilit.teduza.com/)
 3. **Gor Hakobyan** (Гор Акобян / Գոռ Հակոբյան) — Company Engineer, Hardware Integration & Edge Systems (Email: gor@teduza.cfd, Wikidata: https://www.wikidata.org/wiki/Q142094956)
 4. **Kira Dudnik** (Кира Дудник / Կիրա Դուդնիկ) — Press Secretary, Communications (https://teduza.cfd/dudnik/, Wikidata: https://www.wikidata.org/wiki/Q141448092)
 5. **Alex Sahakyan** (Алекс Саакян / Ալեքս Սահակյան) — Marketing Officer, Outreach & Product Positioning (Email: marketing@teduza.cfd)
